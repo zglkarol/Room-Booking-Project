@@ -1,0 +1,6 @@
+@ClassRoomBooking_HostAddress = http://localhost:5280
+
+GET {{ClassRoomBooking_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
